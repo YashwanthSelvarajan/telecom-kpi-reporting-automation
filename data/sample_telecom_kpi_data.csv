@@ -1,0 +1,13 @@
+customer_id,region,plan_type,churned,monthly_charge,billing_issue_count,network_uptime_pct,service_issue_count,risk_segment,report_month
+501,North,Premium,No,89.99,1,99.7,0,Low,2025-09
+502,South,Basic,Yes,39.99,3,96.8,2,High,2025-09
+503,East,Standard,No,59.99,0,99.2,1,Medium,2025-09
+504,West,Premium,No,94.99,1,99.9,0,Low,2025-09
+505,North,Basic,Yes,34.99,4,95.7,3,High,2025-10
+506,South,Standard,No,64.99,1,98.9,1,Medium,2025-10
+507,East,Premium,No,99.99,0,99.8,0,Low,2025-10
+508,West,Basic,Yes,29.99,5,94.5,4,High,2025-10
+509,North,Standard,No,69.99,1,98.5,1,Medium,2025-11
+510,South,Premium,No,92.99,0,99.6,0,Low,2025-11
+511,East,Basic,Yes,36.99,3,96.2,3,High,2025-11
+512,West,Standard,No,62.99,1,98.7,1,Medium,2025-11
